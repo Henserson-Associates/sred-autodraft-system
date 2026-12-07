@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 from typing import Any, Dict
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 
 DOCX_MIME = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
